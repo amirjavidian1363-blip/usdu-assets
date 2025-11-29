@@ -1,0 +1,23 @@
+{
+  "name": "USD University",
+  "logoURI": "https://raw.githubusercontent.com/amirjavidian1363-blip/usdu-assets/main/logo.png",
+  "keywords": ["stablecoin", "usdu", "usd-university", "pegged"],
+  "tags": {
+    "stablecoin": {
+      "name": "Stablecoin",
+      "description": "Tokens pegged to USD"
+    }
+  },
+  "tokens": [
+    {
+      "chainId": 56,
+      "address": "0x94a5642190d0f07f6510a0364bae417cf6e625f1",
+      "symbol": "USDU",
+      "name": "USD University",
+      "decimals": 6,
+      "logoURI": "https://raw.githubusercontent.com/amirjavidian1363-blip/usdu-assets/main/logo.png"
+    }
+  ],
+  "timestamp": "2025-11-29T15:00:00+00:00",
+  "version": { "major": 1, "minor": 0, "patch": 0 }
+}
